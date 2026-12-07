@@ -1,0 +1,22 @@
+Add six JPG photos to this folder using these exact filenames:
+
+1. birthday-photo.jpg (the current first photo)
+2. birthday-photo-2.jpg
+3. birthday-photo-3.jpg
+4. birthday-photo-4.jpg
+5. birthday-photo-5.jpg
+6. birthday-photo-6.jpg
+
+The page forms each photo from animated letters and numbers, holds it for
+three seconds, then swirls into another available photo in a shuffled order.
+The first photo remains birthday-photo.jpg. Add the other five files before
+opening the page to include them in the slideshow.
+
+Photos larger than 1600 pixels on the longest side are downsampled for
+rendering. For faster startup, use JPGs around 1600 pixels or less. Portrait-
+oriented photos work best with the full-screen layout.
+
+Optional music:
+Add a 30-second MP3 as birthday-song.mp3. The page attempts autoplay and stops
+playback at 30 seconds. Some browsers require a first tap before they allow
+audio; if autoplay is blocked, tap anywhere to start the music.

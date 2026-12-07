@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#030408">
+  <title>Happy Birthday, Madam</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="birthday-scene">
+    <figure class="photo-frame">
+      <img
+        class="portrait-source"
+        id="birthday-photo"
+        src="assets/birthday-photo.jpg"
+        alt="A portrait of the birthday celebrant"
+        fetchpriority="high"
+        decoding="async"
+      >
+    </figure>
+    <canvas class="portrait-canvas" id="portrait-canvas" aria-hidden="true"></canvas>
+    <div class="photo-shade" aria-hidden="true"></div>
+    <canvas class="particle-canvas" id="particle-canvas" aria-hidden="true"></canvas>
+
+    <header class="topbar">
+      <p class="brand">Digital bloom <span aria-hidden="true">/</span> 0101</p>
+      <p class="photo-status" id="photo-status" role="status" aria-live="polite"></p>
+    </header>
+
+    <section class="greeting" aria-label="Birthday greeting">
+      <p class="eyebrow"><span aria-hidden="true">✦</span> Wishing you a beautiful year ahead <span aria-hidden="true">✦</span></p>
+      <h1 class="headline">Happy Birthday,<span>Madam</span></h1>
+      <p class="message">May your day be filled with love, laughter, and little moments of magic.</p>
+    </section>
+
+  </main>
+
+  <audio id="birthday-audio" src="assets/birthday-song.mp3" preload="auto" autoplay></audio>
+  <p class="visually-hidden" id="music-status" role="status" aria-live="polite"></p>
+</body>
+</html>
